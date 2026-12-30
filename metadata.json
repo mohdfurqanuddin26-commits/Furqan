@@ -1,0 +1,6 @@
+{
+  "name": "Mordence AI",
+  "description": "A clean, dark-themed AI helper for adults 18+ that answers questions, explains concepts, helps with learning, and writes video ideas and scripts in any language with RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

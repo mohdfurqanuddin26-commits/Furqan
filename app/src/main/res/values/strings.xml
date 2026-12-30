@@ -1,0 +1,162 @@
+<resources>
+    <string name="app_name">Mordence AI</string>
+    <string name="cd_mordence_logo">Mordence AI logo</string>
+
+    <!-- Brand & Common -->
+    <string name="brand_name">Mordence AI</string>
+    <string name="adults_only_badge">18+ Adults Only</string>
+    <string name="ai_disclaimer_short">AI can make mistakes. Please verify important information.</string>
+    <string name="placeholder_ai_notice_title">Preview mode · Sample responses</string>
+    <string name="placeholder_ai_notice_body">Live Gemini AI requires Firebase setup. Replies below are clearly labeled samples.</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_copy">Copy reply</string>
+    <string name="action_copied">Copied to clipboard</string>
+    <string name="action_new_chat">New chat</string>
+    <string name="action_send">Send message</string>
+    <string name="action_continue">Continue</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_history">History</string>
+    <string name="nav_subscription">Plan</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_open_menu">Open navigation menu</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_headline">Think clearer.\nLearn faster.\nCreate smarter.</string>
+    <string name="welcome_subtitle">A calm, friendly AI helper for adults worldwide. Ask questions, understand tricky topics, practice skills, and draft video ideas and scripts in your language.</string>
+    <string name="welcome_feature_qa_title">Answers &amp; Explanations</string>
+    <string name="welcome_feature_qa_desc">Plain-language answers and step-by-step explanations.</string>
+    <string name="welcome_feature_learn_title">Learning Companion</string>
+    <string name="welcome_feature_learn_desc">Study plans, quizzes, summaries, and guided practice.</string>
+    <string name="welcome_feature_video_title">Video Ideas &amp; Scripts</string>
+    <string name="welcome_feature_video_desc">Hooks, outlines, and full scripts ready to record.</string>
+    <string name="welcome_feature_rtl_title">Worldwide &amp; RTL Ready</string>
+    <string name="welcome_feature_rtl_desc">Replies match your language, including Arabic, Hebrew, Urdu, and Persian.</string>
+    <string name="welcome_cta">Get started</string>
+    <string name="welcome_legal_prefix">By continuing, you agree to the draft </string>
+    <string name="welcome_terms_link">Terms</string>
+    <string name="welcome_legal_and"> and </string>
+    <string name="welcome_privacy_link">Privacy Policy</string>
+
+    <!-- Sign-In Screen -->
+    <string name="signin_title">Sign in to Mordence AI</string>
+    <string name="signin_subtitle">Confirm you are 18 or older to get started. Your chats stay private to you.</string>
+    <string name="signin_age_confirm">I confirm that I am 18 years of age or older.</string>
+    <string name="signin_age_required_error">Please confirm you are 18 or older before continuing.</string>
+    <string name="signin_google_button">Continue with Google</string>
+    <string name="signin_google_unavailable_title">Google Sign-In needs Firebase</string>
+    <string name="signin_google_unavailable_body">Because Firebase setup was skipped, real Google Sign-In and cloud sync are not active yet. Enable Firebase anytime to connect your Google account and keep chats synced across devices.</string>
+    <string name="signin_preview_button">Enter local preview (on this device)</string>
+    <string name="signin_preview_note">Local preview stores your chats privately on this device with sample AI replies.</string>
+    <string name="signin_account_note">Your conversations are private. Never share passwords, payment details, or sensitive personal data in chat.</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_empty_title">How can I help today?</string>
+    <string name="chat_empty_subtitle">Write in any language. Try a prompt below or type your own question.</string>
+    <string name="chat_input_placeholder">Ask anything, or paste a topic…</string>
+    <string name="chat_thinking">Drafting a reply…</string>
+    <string name="chat_window_ready">Free · 4h window starts on send</string>
+    <string name="chat_window_expired_title">Daily 4-hour window used</string>
+    <string name="chat_window_expired_body">Your Free window has ended for today. Your next 4-hour window unlocks when the countdown finishes, or view the Pro plan for unlimited chat time.</string>
+    <string name="chat_view_plans">View plans</string>
+    <string name="chat_sample_badge">SAMPLE</string>
+    <string name="chat_role_user">You</string>
+    <string name="chat_role_ai">Mordence AI</string>
+    <string name="chat_no_image_video_note">Text chat only · Image &amp; video generation coming later.</string>
+    <string name="chat_error_empty">Please type a message before sending.</string>
+    <string name="chat_error_generic">Something went wrong while preparing a reply. Please try again.</string>
+
+    <!-- Prompt Suggestions -->
+    <string name="prompt_explain_title">Explain a concept</string>
+    <string name="prompt_explain_text">Explain compound interest like I am 25 and just got my first salary.</string>
+    <string name="prompt_video_title">Video script idea</string>
+    <string name="prompt_video_text">Write a 60-second YouTube Shorts script about 3 habits that improve focus.</string>
+    <string name="prompt_learn_title">Help me learn</string>
+    <string name="prompt_learn_text">Create a simple 5-day beginner study plan for learning basic Spanish.</string>
+    <string name="prompt_rtl_title">Try RTL (Arabic)</string>
+    <string name="prompt_rtl_text">أعطني 3 أفكار لفيديو قصير عن تعلم مهارة جديدة بسرعة</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Chat history</string>
+    <string name="history_search_placeholder">Search chats…</string>
+    <string name="history_empty_title">No saved chats yet</string>
+    <string name="history_empty_body">Start a conversation and your chats will appear here privately on your device.</string>
+    <string name="history_delete_chat_title">Delete this chat?</string>
+    <string name="history_delete_chat_body">This will permanently remove the conversation and all of its messages.</string>
+    <string name="history_delete_all">Delete all</string>
+    <string name="history_delete_all_title">Delete all chats?</string>
+    <string name="history_delete_all_body">This permanently removes every saved conversation from this device. This cannot be undone.</string>
+    <string name="history_private_banner">Private to you · Local preview storage</string>
+    <string name="cd_delete_chat">Delete chat</string>
+
+    <!-- Subscription Screen -->
+    <string name="sub_title">Plans &amp; subscription</string>
+    <string name="sub_rule_banner_title">Clear usage rule before you pay</string>
+    <string name="sub_rule_banner_body">Free users get one 4-hour window every 24 hours, starting at their first message. Pro has no time limit, with fair-use protection against bots and extreme use.</string>
+    <string name="sub_free_title">Free</string>
+    <string name="sub_free_price">$0</string>
+    <string name="sub_free_period">forever</string>
+    <string name="sub_free_feat_1">One 4-hour chat window every 24 hours</string>
+    <string name="sub_free_feat_2">Timer starts only on your first message</string>
+    <string name="sub_free_feat_3">Multilingual &amp; RTL language support</string>
+    <string name="sub_free_feat_4">Chat history &amp; copy replies</string>
+    <string name="sub_current_badge">Current plan</string>
+    <string name="sub_pro_title">Pro</string>
+    <string name="sub_pro_price">$12</string>
+    <string name="sub_pro_period">/ month (test pricing)</string>
+    <string name="sub_pro_feat_1">No daily 4-hour time limit</string>
+    <string name="sub_pro_feat_2">Fair-use protection against bots &amp; extreme abuse</string>
+    <string name="sub_pro_feat_3">Cancel anytime in one step</string>
+    <string name="sub_pro_feat_4">Server-verified plan &amp; limits</string>
+    <string name="sub_stripe_title">Stripe Checkout (Test Mode)</string>
+    <string name="sub_stripe_body">Subscriptions, secret Stripe keys, webhook updates, and daily usage limits must run on a trusted backend server—never inside the app. Once your backend endpoint is connected, this button will open Stripe Checkout in test mode with an easy cancel portal.</string>
+    <string name="sub_stripe_cta">Subscribe to Pro (Backend required)</string>
+    <string name="sub_cancel_cta">Manage / Cancel subscription</string>
+    <string name="sub_window_status_title">Your Free window status</string>
+    <string name="sub_window_not_started">Ready — your next 4-hour window has not started yet.</string>
+    <string name="sub_window_active">Window active — time remaining:</string>
+    <string name="sub_window_cooldown">Daily window used — resets in:</string>
+    <string name="sub_reset_preview_timer">Reset local preview timer</string>
+    <string name="sub_server_note">Note: Real limits must be checked on your server to prevent tampering.</string>
+    <string name="sub_checkout_notice_title">Checkout not connected yet</string>
+    <string name="sub_checkout_notice_body">To protect your Stripe secret key, payments cannot run directly from the app. Connect a server endpoint (for example, Cloud Functions + Stripe webhooks) to enable live test-mode checkout and instant cancellation.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_account">Account &amp; Sync</string>
+    <string name="settings_account_preview">Local Preview User</string>
+    <string name="settings_account_subtitle">Adults 18+ confirmed · Stored on this device</string>
+    <string name="settings_account_cloud_hint">Enable Firebase in AI Studio to turn on real Google Sign-In, cloud chat sync, and live Gemini responses.</string>
+    <string name="settings_section_reading">Reading &amp; Language</string>
+    <string name="settings_text_size">Text size</string>
+    <string name="settings_size_normal">Normal</string>
+    <string name="settings_size_large">Large</string>
+    <string name="settings_size_xl">Extra large</string>
+    <string name="settings_direction">Layout direction (RTL test)</string>
+    <string name="settings_dir_auto">Auto</string>
+    <string name="settings_dir_ltr">LTR</string>
+    <string name="settings_dir_rtl">RTL</string>
+    <string name="settings_section_help">Status &amp; Verification</string>
+    <string name="settings_simulate_error">Test clear error state in chat</string>
+    <string name="settings_simulate_error_desc">Triggers a sample error message so you can check error recovery and retry.</string>
+    <string name="settings_section_legal">Privacy, Safety &amp; Legal</string>
+    <string name="settings_privacy_policy">Draft Privacy Policy</string>
+    <string name="settings_terms">Draft Terms of Service</string>
+    <string name="settings_section_danger">Account Data</string>
+    <string name="settings_sign_out">Leave preview &amp; return to Welcome</string>
+    <string name="settings_delete_account">Delete account &amp; all data</string>
+    <string name="settings_delete_account_title">Delete account &amp; all data?</string>
+    <string name="settings_delete_account_body">This permanently deletes all chats, messages, settings, and age confirmation stored on this device. Once cloud sync is enabled, it will also delete your server-side profile and conversations.</string>
+    <string name="settings_delete_account_confirm">Delete everything</string>
+    <string name="settings_version">Mordence AI · Version 1.0 (Local Preview)</string>
+
+    <!-- Legal Drafts -->
+    <string name="legal_draft_badge">DRAFT — Review with a legal advisor before launch</string>
+    <string name="privacy_title">Privacy Policy (Draft)</string>
+    <string name="terms_title">Terms of Service (Draft)</string>
+</resources>
